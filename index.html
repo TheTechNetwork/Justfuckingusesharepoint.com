@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Everything can be in SharePoint. Yes, everything. Just fucking use SharePoint." />
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>Just Fucking Use SharePoint</title>
+
+  <meta property="og:title" content="Just Fucking Use SharePoint" />
+  <meta property="og:description" content="Files. Docs. Wikis. Decisions. Regret. Everything belongs in SharePoint." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+                   "Apple Color Emoji","Segoe UI Emoji";
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 72px 20px 110px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 6.5vw, 4.6rem);
+      margin: 0 0 16px;
+      letter-spacing: -1px;
+    }
+
+    .lede {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      max-width: 85ch;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      margin: 54px 0 16px;
+      font-size: 1.7rem;
+    }
+
+    p { margin: 12px 0; }
+    ul { margin: 12px 0 0 22px; }
+    li { margin: 8px 0; }
+
+    .doctrine {
+      border: 3px solid rgba(127,127,127,0.45);
+      border-radius: 26px;
+      padding: 26px;
+      margin: 32px 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      background:
+        radial-gradient(900px 300px at 12% 0%, rgba(127,127,127,.2), transparent 60%),
+        rgba(127,127,127,.05);
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+      margin-top: 18px;
+    }
+
+    @media (min-width: 920px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      border: 1px solid rgba(127,127,127,0.35);
+      border-radius: 20px;
+      padding: 18px;
+      background: rgba(127,127,127,0.04);
+    }
+
+    .card strong {
+      display: block;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      margin-top: 10px;
+      opacity: 0.92;
+    }
+
+    .law {
+      border-left: 6px solid rgba(127,127,127,0.55);
+      padding-left: 16px;
+      margin: 22px 0;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .verdict {
+      border: 2px dashed rgba(127,127,127,0.5);
+      border-radius: 26px;
+      padding: 26px;
+      margin: 40px 0;
+      font-size: 1.25rem;
+      font-weight: 900;
+      background: rgba(127,127,127,0.06);
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: rgba(127,127,127,0.3);
+      margin: 64px 0;
+    }
+
+    footer {
+      margin-top: 90px;
+      font-size: 0.95rem;
+      opacity: 0.88;
+    }
+
+    footer ul { margin-left: 18px; }
+
+    .fineprint {
+      margin-top: 12px;
+      opacity: 0.82;
+    }
+
+    a { text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+
+<body>
+<main>
+
+<h1>Just Fucking Use SharePoint.</h1>
+
+<p class="lede">
+  Everything can be in SharePoint.<br>
+  Files. Docs. Wikis. Policies. Decisions.<br>
+  Meeting notes. Roadmaps. Postmortems.<br>
+  Your hopes. Your dreams. Your unresolved Jira tickets.
+</p>
+
+<div class="doctrine">
+  THE DOCTRINE<br><br>
+  If it is internal, needs permissions, and someone will ask
+  “where the hell is that?” — it belongs in SharePoint.
+</div>
+
+<h2>Yes. Everything.</h2>
+
+<div class="grid">
+  <div class="card">
+    <strong>Documents</strong>
+    <p>Obviously. If you disagree, please present your email-attachment strategy to legal.</p>
+  </div>
+  <div class="card">
+    <strong>Internal knowledge</strong>
+    <p>If your “wiki” needs a startup, a browser extension, and a sales call, you are doing cosplay.</p>
+  </div>
+  <div class="card">
+    <strong>Decisions</strong>
+    <p>“Why did we do this?” should not require Slack archaeology and three former employees.</p>
+  </div>
+  <div class="card">
+    <strong>Onboarding</strong>
+    <p>Tribal knowledge is just undocumented failure waiting for PTO.</p>
+  </div>
+  <div class="card">
+    <strong>Policies</strong>
+    <p>Policies in inboxes are suggestions. Policies in SharePoint are annoying. Correct.</p>
+  </div>
+  <div class="card">
+    <strong>Postmortems</strong>
+    <p>Nothing says “learning organization” like burying incidents in a Google Doc no one can find.</p>
+  </div>
+</div>
+
+<hr>
+
+<h2>“But what about &lt;tool&gt;?”</h2>
+
+<div class="law">
+  Every alternative tool eventually needs permissions, version history,
+  audit logs, retention rules, offboarding, and search.<br><br>
+  The moment you add those, you have reinvented SharePoint.
+  Poorly.
+</div>
+
+<p>
+  “SharePoint isn’t modern.”<br>
+  Neither are filing cabinets, and yet somehow they still work without a roadmap.
+</p>
+
+<h2>Why people say they hate SharePoint</h2>
+<ul>
+  <li>No ownership</li>
+  <li>No structure</li>
+  <li>Permissions assigned like vibes</li>
+  <li>Everything named “Final”</li>
+</ul>
+
+<p>
+  This is not a SharePoint problem.<br>
+  This is a “we refuse to decide anything” problem.
+</p>
+
+<h2>The Radical Solution: Use It On Purpose</h2>
+<ul>
+  <li>Create sites that map to reality (teams, functions, projects)</li>
+  <li>Assign owners with names, not job titles</li>
+  <li>One thing lives in one place</li>
+  <li>Link things instead of copying them</li>
+  <li>Accept that governance is boring and required</li>
+</ul>
+
+<div class="verdict">
+  If your internal knowledge system collapses when one person leaves,
+  you don’t have culture.<br><br>
+  You have a memory leak.<br><br>
+  Just fucking use SharePoint.
+</div>
+
+<footer>
+  Built to end internal tool sprawl and “where is that file?” meetings.
+
+  <div class="fineprint">
+    If this helped, you may also enjoy our other calm and reasonable advice:
+    <ul>
+      <li>
+        <a href="https://justfuckingusecron.com" target="_blank" rel="noopener">
+          justfuckingusecron.com
+        </a>
+        — for when you’re about to schedule a shell script with a distributed system
+      </li>
+      <li>
+        <a href="https://justfuckinguseplaintext.com" target="_blank" rel="noopener">
+          justfuckinguseplaintext.com
+        </a>
+        — for when your data is being held hostage by proprietary vibes
+      </li>
+      <li>
+        <a href="https://justfuckingusestandards.com" target="_blank" rel="noopener">
+          justfuckingusestandards.com
+        </a>
+        — for when you’re about to invent a format, protocol, or API “because ours is different”
+      </li>
+    </ul>
+  </div>
+
+  <div class="fineprint">
+    Source:
+    <a href="https://github.com/TheTechNetwork/justfuckingusesharepoint.com" target="_blank" rel="noopener">
+      github.com/TheTechNetwork/justfuckingusesharepoint.com
+    </a>
+  </div>
+
+  <div class="fineprint">
+    Deployed on Cloudflare Pages. One HTML file. Zero build steps.
+  </div>
+
+  <div class="fineprint">
+    If this page made you angry, it’s because you were about to propose
+    a new tool instead of choosing a folder and moving on.
+  </div>
+</footer>
+
+</main>
+</body>
+</html>
